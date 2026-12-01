@@ -1,6 +1,6 @@
 # LinkedIn Experience — Proposed Revisions
 
-## Agentic QA Engineer (Jan 2026 - Present) — UPEX Galaxy
+## Agentic QA Engineer (Jan 2026 - Oct 2026) — UPEX Galaxy
 
 > Author of the **Agentic QA Boilerplate** — an open-source QA framework (KATA + Playwright) with a `create-agentic-qa` scaffolder, 20+ agent skills, a full Xray CLI, and 7 MCP integrations.
 >

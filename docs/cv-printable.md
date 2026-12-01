@@ -13,8 +13,10 @@ Senior QA Automation Engineer with 6 years in IT and 5+ years specializing in QA
 Specialized in Playwright, TypeScript, Python, Cucumber, and Robot Framework with a strong track record of modernizing legacy suites,
 integrating tests into CI/CD pipelines, and driving shift-left quality culture. Recently focused on AI/LLM quality
 engineering — building agentic testing frameworks with KATA architecture, designing CI/CD quality gates with
-autonomous workflows, and combining traditional automation with AI-assisted test generation. Fluent in English
-with extensive experience in distributed engineering teams.
+autonomous workflows, and combining traditional automation with AI-assisted test generation. Currently working as an
+Over-the-Phone Interpreter (EN↔ES) for LanguageLine Solutions, delivering real-time interpretation for US healthcare,
+insurance and banking clients — which keeps my English at a professional C1 level in live, high-stakes conversations.
+Fluent in English with extensive experience in distributed engineering teams.
 
 ---
 
@@ -58,7 +60,7 @@ Global leader in web hosting and digital presence — Bluehost, HostGator, Domai
 - Collaborated with DevOps and Dev teams to integrate testing earlier in the SDLC, reducing defects reaching production.
 
 ### UPEX Galaxy — Remote, Argentina
-*Jan 2026 – Present*
+*Jan 2026 – Oct 2026 · 9 mos*
 
 **Agentic QA Engineer (DOJO Program)**
 
@@ -68,6 +70,16 @@ Global leader in web hosting and digital presence — Bluehost, HostGator, Domai
 - Designed CI/CD quality gates across GitHub Actions workflows — Allure dashboards auto-deployed to GitHub Pages on every run.
 - Implemented Jira/Xray test traceability with @atc decorators and a 13-command Xray CLI for automated test case synchronization.
 - Evaluated through UPEX's Agentic QA DOJO — peer-reviewed test architecture and CI/CD design on production-grade products.
+
+### LanguageLine Solutions (contract via Epicus Corporate) — Remote
+*Oct 2026 – Present*
+
+**Over-the-Phone Interpreter (EN ↔ ES)**
+
+- Provide real-time EN↔ES interpretation for US callers across healthcare, insurance, banking and emergency verticals — trained and certified through LanguageLine's technical levels L1–L4 (general, healthcare, financial); L5 legal out of scope.
+- Completed paid core training + 70 h of mentoring on LanguageLine platforms (ONIS, ISA, MCO) under HIPAA/PHI, privacy and code-of-ethics compliance.
+- Deliver meaning-by-meaning interpretation under strict accuracy, latency and protocol standards in live, zero-prep, high-stakes conversations.
+- Keep C1 English operational daily with US-based clients while staying sharp on US healthcare/financial domain vocabulary and real-time communication.
 
 ### Coderhouse — Argentina
 *Jul 2021 – Feb 2022 · 8 mos*
@@ -96,6 +108,7 @@ Delivered instruction and hands-on mentoring for Node.js, Express, MongoDB, and 
 | Agentic Quality Automation Engineer | UPEX Galaxy | 2026 |
 | Playwright — Test Automation Expertise | UPEX Galaxy | 2026 |
 | IA y Automatización de Flujos de Trabajo | Campus Virtual UNC | Jan 2026 |
+| LanguageLine — Technical Interpretation (L1–L4) | LanguageLine Solutions | 2026 |
 | EF SET English Certificate (C1 Advanced) | EF International Language Centers | — |
 | How to Give Feedback People Can Actually Use | LinkedIn Learning | Mar 2024 |
 
@@ -104,4 +117,4 @@ Delivered instruction and hands-on mentoring for Node.js, Express, MongoDB, and 
 ## Languages
 
 - **Spanish** — Native
-- **English** — Fluent (C1 Advanced)
+- **English** — Advanced (C1) — daily professional use; currently interpreting live for US healthcare & finance clients

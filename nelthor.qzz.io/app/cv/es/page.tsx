@@ -49,7 +49,10 @@ export default function CVEsPage() {
             Especializado en Playwright, TypeScript, Python, Cucumber y Robot Framework, con un historial comprobado de modernización de
             suites legacy, integración de tests en pipelines CI/CD e impulso de la cultura shift-left. Recientemente enfocado en ingeniería
             de calidad con IA/LLM — construcción de frameworks de testing agente con arquitectura KATA, diseño de quality gates en CI/CD y
-            combinación de automatización tradicional con generación de tests asistida por IA. Inglés fluido con experiencia en equipos distribuidos.
+            combinación de automatización tradicional con generación de tests asistida por IA. Actualmente desempeñándome como
+            Intérprete Telefónico (EN↔ES) para LanguageLine Solutions, brindando interpretación en tiempo real para clientes de
+            salud, seguros y banca de EE. UU. — lo que mantiene mi inglés en un nivel profesional C1 en conversaciones en vivo
+            de alta responsabilidad. Inglés fluido con experiencia en equipos distribuidos.
           </p>
         </section>
 
@@ -140,7 +143,7 @@ export default function CVEsPage() {
                 <h3 className="font-semibold">UPEX Galaxy</h3>
                 <p className="text-sm text-[var(--color-text-muted)]">Remoto, Argentina</p>
               </div>
-              <span className="text-sm text-[var(--color-text-muted)] whitespace-nowrap">Ene 2026 – Presente</span>
+              <span className="text-sm text-[var(--color-text-muted)] whitespace-nowrap">Ene 2026 – Oct 2026 • 9 meses</span>
             </div>
             <p className="text-sm text-[var(--color-accent)] font-medium mb-1">Agentic QA Engineer (Programa DOJO)</p>
             <ul className="space-y-2 text-sm text-[var(--color-text)]">
@@ -167,6 +170,38 @@ export default function CVEsPage() {
               <li className="flex gap-2">
                 <span className="text-[var(--color-accent)] mt-1">▸</span>
                 Evaluado a través del DOJO de Agentic QA de UPEX — arquitectura de pruebas y diseño CI/CD revisados por pares sobre productos con salida a producción.
+              </li>
+            </ul>
+          </div>
+
+          <div className="mb-6">
+            <div className="flex justify-between items-start mb-2">
+              <div>
+                <h3 className="font-semibold">
+                  LanguageLine Solutions
+                  <span className="font-normal text-[var(--color-text-muted)]">(contrato vía Epicus Corporate)</span>
+                </h3>
+                <p className="text-sm text-[var(--color-text-muted)]">Remoto — contratado desde Argentina</p>
+              </div>
+              <span className="text-sm text-[var(--color-text-muted)] whitespace-nowrap">Oct 2026 – Presente</span>
+            </div>
+            <p className="text-sm text-[var(--color-accent)] font-medium mb-1">Intérprete Telefónico (EN ↔ ES)</p>
+            <ul className="space-y-2 text-sm text-[var(--color-text)]">
+              <li className="flex gap-2">
+                <span className="text-[var(--color-accent)] mt-1">▸</span>
+                Interpretación EN↔ES en tiempo real para llamadas de EE. UU. en los verticales de salud, seguros, banca y emergencias — formación y certificación en los niveles técnicos L1–L4 de LanguageLine (general, salud, financiero); L5 legal fuera de alcance.
+              </li>
+              <li className="flex gap-2">
+                <span className="text-[var(--color-accent)] mt-1">▸</span>
+                Completé el training pago inicial + 70 h de mentoring sobre las plataformas de LanguageLine (ONIS, ISA, MCO) bajo cumplimiento HIPAA/PHI, privacidad y código de ética.
+              </li>
+              <li className="flex gap-2">
+                <span className="text-[var(--color-accent)] mt-1">▸</span>
+                Interpretación sentido a sentido bajo estándares estrictos de precisión, latencia y protocolo en conversaciones en vivo, sin preparación previa y de alta responsabilidad.
+              </li>
+              <li className="flex gap-2">
+                <span className="text-[var(--color-accent)] mt-1">▸</span>
+                Mantengo mi inglés C1 operativo a diario con clientes de EE. UU. mientras afino vocabulario de dominio (salud/finanzas US) y comunicación en tiempo real.
               </li>
             </ul>
           </div>
@@ -261,6 +296,11 @@ export default function CVEsPage() {
               </p>
             </div>
             <div className="p-4 rounded-lg bg-[var(--color-bg)] border border-[var(--color-border)] md:col-span-2">
+              <h3 className="font-semibold text-sm">LanguageLine Solutions — Interpretación Técnica (L1–L4)</h3>
+              <p className="text-sm text-[var(--color-text-muted)]">LanguageLine Solutions • 2026</p>
+              <p className="text-xs text-[var(--color-text-muted)] mt-1">Niveles L1–L4: interpretación general, salud y financiera · Training pago + 70 h de mentoring · Cumplimiento HIPAA/PHI y código de ética</p>
+            </div>
+            <div className="p-4 rounded-lg bg-[var(--color-bg)] border border-[var(--color-border)] md:col-span-2">
               <h3 className="font-semibold text-sm">How to Give Feedback People Can Actually Use</h3>
               <p className="text-sm text-[var(--color-text-muted)]">LinkedIn</p>
               <p className="text-xs mt-1">
@@ -281,7 +321,8 @@ export default function CVEsPage() {
             </div>
             <div className="p-4 rounded-lg bg-[var(--color-bg)] border border-[var(--color-border)] flex-1">
               <h3 className="font-semibold text-sm">Inglés</h3>
-              <p className="text-sm text-[var(--color-text-muted)]">Fluido (C1 Advanced)</p>
+              <p className="text-sm text-[var(--color-text-muted)]">Avanzado (C1) — uso profesional diario</p>
+              <p className="text-xs text-[var(--color-text-muted)] mt-1">Interpretando en vivo para clientes de salud y finanzas de EE. UU.</p>
             </div>
           </div>
         </section>

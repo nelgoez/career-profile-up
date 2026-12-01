@@ -27,7 +27,7 @@ const EXPERIENCE: Record<'en' | 'es', ExperienceEntry[]> = {
     {
       role: 'Agentic QA Engineer',
       company: 'UPEX Galaxy',
-      period: 'Jan 2026 – Present',
+      period: 'Jan 2026 – Oct 2026',
       details: [
         'Built the Agentic QA Boilerplate (KATA + Playwright + TypeScript) — open-source framework shipped with a create-agentic-qa scaffolder, 20+ agent skills, a full Xray CLI, and 7 MCP integrations',
         'Orchestrated the full Stage 0→6 QA lifecycle: shift-left testing → sprint testing → test documentation → test automation → regression GO/NO-GO',
@@ -35,6 +35,17 @@ const EXPERIENCE: Record<'en' | 'es', ExperienceEntry[]> = {
         'CI/CD quality gates across GitHub Actions workflows — Allure dashboards auto-deployed on every run',
         'Jira/Xray traceability via @atc decorators and a 13-command Xray CLI for automated case sync',
         'Evaluated through UPEX\'s Agentic QA DOJO program',
+      ],
+    },
+    {
+      role: 'Over-the-Phone Interpreter (EN ↔ ES)',
+      company: 'LanguageLine Solutions (contract via Epicus Corporate)',
+      period: 'Oct 2026 – Present',
+      details: [
+        'Provide real-time EN↔ES interpretation for US callers across healthcare, insurance, banking and emergency verticals — trained and certified through LanguageLine\'s technical levels L1–L4 (general, healthcare, financial); L5 legal out of scope',
+        'Completed paid core training + 70 h of mentoring on LanguageLine platforms (ONIS, ISA, MCO) under HIPAA/PHI, privacy and code-of-ethics compliance',
+        'Deliver meaning-by-meaning interpretation under strict accuracy, latency and protocol standards in live, zero-prep, high-stakes conversations',
+        'Keep C1 English operational daily with US-based clients while staying sharp on US healthcare/financial domain vocabulary and real-time communication',
       ],
     },
   ],
@@ -55,7 +66,7 @@ const EXPERIENCE: Record<'en' | 'es', ExperienceEntry[]> = {
     {
       role: 'Agentic QA Engineer',
       company: 'UPEX Galaxy',
-      period: 'Ene 2026 – Presente',
+      period: 'Ene 2026 – Oct 2026',
       details: [
         'Construí el Agentic QA Boilerplate (KATA + Playwright + TypeScript) — framework open-source con scaffolder create-agentic-qa, 20+ skills de agente, un CLI completo de Xray y 7 integraciones MCP',
         'Orquesté el ciclo de vida QA Stage 0→6 completo: shift-left testing → sprint testing → documentación de pruebas → automatización → regresión GO/NO-GO',
@@ -63,6 +74,17 @@ const EXPERIENCE: Record<'en' | 'es', ExperienceEntry[]> = {
         'Quality gates de CI/CD en workflows de GitHub Actions — dashboards Allure desplegados automáticamente en cada ejecución',
         'Trazabilidad Jira/Xray vía decoradores @atc y un CLI de Xray de 13 comandos para sincronización automatizada de casos',
         'Evaluado a través del programa Agentic QA DOJO de UPEX',
+      ],
+    },
+    {
+      role: 'Intérprete Telefónico (EN ↔ ES)',
+      company: 'LanguageLine Solutions (contrato vía Epicus Corporate)',
+      period: 'Oct 2026 – Presente',
+      details: [
+        'Interpretación EN↔ES en tiempo real para llamadas de EE. UU. en los verticales de salud, seguros, banca y emergencias — formación y certificación en los niveles técnicos L1–L4 de LanguageLine (general, salud, financiero); L5 legal fuera de alcance',
+        'Completé el training pago inicial + 70 h de mentoring sobre las plataformas de LanguageLine (ONIS, ISA, MCO) bajo cumplimiento HIPAA/PHI, privacidad y código de ética',
+        'Interpretación sentido a sentido bajo estándares estrictos de precisión, latencia y protocolo en conversaciones en vivo, sin preparación previa y de alta responsabilidad',
+        'Mantengo mi inglés C1 operativo a diario con clientes de EE. UU. mientras afino vocabulario de dominio (salud/finanzas US) y comunicación en tiempo real',
       ],
     },
   ],
